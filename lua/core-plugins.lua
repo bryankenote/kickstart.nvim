@@ -248,13 +248,13 @@ require('lazy').setup({
         italic_comments = true,
         disable_nvimtree_bg = true,
         group_overrides = {
-          NormalFloat = { fg = c.vscFront, bg = 'NONE' },
-          FloatBorder = { fg = c.vscLineNumber, bg = 'NONE' },
+          NormalFloat = { fg = c.d_gray_170, bg = 'NONE' },
+          FloatBorder = { fg = c.d_gray_70, bg = 'NONE' },
           -- GitGutterChange = { fg = c.vscMediumBlue, bg = 'NONE' },
           -- GitSignsChange = { fg = c.vscMediumBlue, bg = 'NONE' },
-          Comment = { fg = c.vscGray, bg = 'NONE', italic = true },
-          -- SpecialComment = { fg = c.vscGray, bg = 'NONE', italic = true },
-          -- ['@comment'] = { fg = c.vscGray, bg = 'NONE', italic = true },
+          Comment = { fg = c.d_gray_120, bg = 'NONE', italic = true },
+          -- SpecialComment = { fg = c.d_gray_120, bg = 'NONE', italic = true },
+          -- ['@comment'] = { fg = c.d_gray_120, bg = 'NONE', italic = true },
         },
       }
       require('vscode').load()
